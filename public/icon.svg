@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#0E1D2F" />
+      <stop offset="100%" stop-color="#07090E" />
+    </radialGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.2" />
+      <stop offset="30%" stop-color="#22D3EE" stop-opacity="1" />
+      <stop offset="70%" stop-color="#22D3EE" stop-opacity="1" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.2" />
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed dark observatory canvas -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)" />
+
+  <!-- Subtle concentric seismic rings -->
+  <circle cx="256" cy="256" r="184" fill="none" stroke="#06B6D4" stroke-width="4" stroke-opacity="0.22" />
+  <circle cx="256" cy="256" r="130" fill="none" stroke="#06B6D4" stroke-width="5" stroke-opacity="0.42" />
+  <circle cx="256" cy="256" r="76" fill="none" stroke="#22D3EE" stroke-width="6" stroke-opacity="0.65" />
+
+  <!-- Seismograph pulse trace -->
+  <path
+    d="M 76 256 L 146 256 L 172 214 L 204 318 L 244 134 L 280 374 L 314 198 L 340 282 L 366 256 L 436 256"
+    fill="none"
+    stroke="url(#waveGrad)"
+    stroke-width="18"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Epicenter highlight core -->
+  <circle cx="256" cy="256" r="22" fill="#F59E0B" />
+  <circle cx="256" cy="256" r="9" fill="#FFFFFF" />
+</svg>

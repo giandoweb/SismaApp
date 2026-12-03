@@ -1,11 +1,30 @@
-<div align="center">
+# Sisma
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Webapp di monitoraggio sismico mondiale in tempo reale con copertura globale e filtro per nazioni, selezione della soglia di magnitudo, mappa interattiva multi-livello con animazioni delle onde sismiche, riproduzione temporale e allerte personalizzate per zona e magnitudo.
 
-  <h1>Built with AI Studio</h2>
+## Funzionalità principali
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Copertura mondiale e per nazione**: dati reali in tempo reale da USGS e INGV, filtrabili per tutto il mondo o per singola nazione/regione.
+- **Filtro magnitudo**: visualizzazione immediata a partire dalla soglia scelta (es. `2+`, `3+`, `4+` o cursore continuo).
+- **Mappa interattiva e animata**: 4 stili senza API key (**Sismica**, **OSM**, **Topo**, **Satellitare**), onde sismiche animate sugli epicentri e riproduzione cronologica temporale.
+- **Allerte personalizzate**: creazione di regole per nazione o per raggio geografico selezionabile direttamente sulla mappa, con segnale acustico e notifiche browser.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Avvio in locale
 
-</div>
+```bash
+npm install
+npm run dev
+```
+
+## Build di produzione
+
+```bash
+npm run build
+```
+
+## Pubblicazione su GitHub Pages
+
+1. Carica questo progetto in una nuova repository GitHub (branch `main`).
+2. Vai su **Settings → Pages** della repository.
+3. In **Build and deployment → Source**, seleziona **GitHub Actions**.
+4. Il workflow incluso in `.github/workflows/deploy.yml` compilerà e pubblicherà automaticamente l'app.

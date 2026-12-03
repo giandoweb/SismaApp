@@ -1,0 +1,6 @@
+{
+  "name": "Sisma",
+  "description": "Osservatorio sismico mondiale in tempo reale con filtri per nazione e magnitudo, mappa animata e allerte personalizzate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
